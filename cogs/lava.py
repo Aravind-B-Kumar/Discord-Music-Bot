@@ -1609,7 +1609,7 @@ class Music(commands.Cog):
                     raise Exception()             
             except:
                 try:
-                    genius = Genius('KFJnh_CzKWQDQOqeV7aqZKRQOrqRJi2gLQQdUSMQ1RIRnCp92UrKs7lEygGTXZcE')
+                    genius = Genius('genius token')
                     lyrics = genius.search_song(name).lyrics.replace('EmbedShare URLCopyEmbedCopy','').replace('Embed','').rstrip('1234567890')                    
                 except Exception as e:
                     return await interaction.followup.send('Couldn\'t find lyrics')                
