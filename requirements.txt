@@ -1,0 +1,14 @@
+uvloop  
+PyNaCl  
+buttons   
+bs4  
+psutil 
+youtube-search-python
+deezer-python-async
+aiosqlite
+loguru
+jishaku
+duration
+lrcup
+motor
+topggpy

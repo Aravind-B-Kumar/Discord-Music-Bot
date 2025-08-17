@@ -1,0 +1,8 @@
+dpy:
+	embed-> random embed color if not mentioned
+
+
+wavelink:
+	queue reverse
+	filter added
+	partial track uri kwarg
